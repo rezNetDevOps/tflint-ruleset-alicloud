@@ -1,0 +1,40 @@
+name: False positive
+description: A rule reports an issue on a configuration that Alibaba Cloud accepts.
+labels: ["false positive"]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Rule
+      placeholder: alicloud_instance_invalid_instance_type_format
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Configuration
+      description: The smallest Terraform configuration that triggers the rule. Remove secrets and account IDs.
+      render: hcl
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: TFLint output
+      render: console
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Why the value is valid
+      description: For example, `terraform apply` succeeded with it, or a link to the Alibaba Cloud documentation that allows it.
+    validations:
+      required: true
+  - type: input
+    id: tflint-version
+    attributes:
+      label: TFLint version
+      description: Output of `tflint --version`, which includes the plugin version.
+    validations:
+      required: true

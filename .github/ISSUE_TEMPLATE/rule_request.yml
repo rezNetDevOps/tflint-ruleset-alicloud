@@ -1,0 +1,31 @@
+name: Rule request
+description: Suggest a new rule.
+labels: ["rule", "enhancement"]
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Resource and argument
+      placeholder: alicloud_disk.category
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What the rule should catch
+      description: The mistake, and what happens today. Does `terraform validate` or `terraform plan` catch it? Does `terraform apply` fail?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A configuration the rule should report.
+      render: hcl
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Alibaba Cloud documentation
+      description: A link to the page that states the constraint.
