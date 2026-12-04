@@ -82,7 +82,7 @@ See [Writing Plugins](https://github.com/terraform-linters/tflint/blob/master/do
 
 ## Contributing
 
-Bug reports, false positive reports and rule requests are welcome as [issues](https://github.com/rezNetDevOps/tflint-ruleset-alicloud/issues). For anything larger than a small fix, open an issue before sending a pull request.
+Bug reports, false positive reports and rule requests are welcome as [issues](https://github.com/rezNetDevOps/tflint-ruleset-alicloud/issues). For anything larger than a small fix, open an issue before sending a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to build, test and add a rule.
 
 ## License
 

@@ -1,0 +1,36 @@
+name: Bug report
+description: The plugin crashes, fails to load, or behaves differently from its documentation.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: What you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Configuration
+      description: The smallest Terraform configuration and `.tflint.hcl` that show the problem. Remove secrets and account IDs.
+      render: hcl
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: TFLint output. Run with `TFLINT_LOG=debug` if the plugin crashes or fails to load.
+      render: console
+  - type: input
+    id: tflint-version
+    attributes:
+      label: TFLint version
+      description: Output of `tflint --version`, which includes the plugin version.
+    validations:
+      required: true
+  - type: input
+    id: provider-version
+    attributes:
+      label: alicloud provider version
