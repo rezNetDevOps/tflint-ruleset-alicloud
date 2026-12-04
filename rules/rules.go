@@ -8,5 +8,6 @@ var Rules = []tflint.Rule{
 	NewAlicloudInstancePrepaidMissingPeriodRule(),
 	NewAlicloudOssBucketInvalidNameRule(),
 	NewAlicloudProviderLegacySourceRule(),
+	NewAlicloudSecurityGroupRuleInvalidIPProtocolRule(),
 	NewAlicloudVswitchInvalidZoneIDFormatRule(),
 }
