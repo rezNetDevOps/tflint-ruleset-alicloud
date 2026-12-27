@@ -19,5 +19,6 @@ These rules enforce best practices.
 
 |Rule|Severity|Enabled by default|
 | --- | --- | --- |
+|[alicloud_instance_previous_generation_type](alicloud_instance_previous_generation_type.md)|WARNING|no|
 |[alicloud_provider_legacy_source](alicloud_provider_legacy_source.md)|NOTICE|no|
 |[alicloud_resource_missing_tags](alicloud_resource_missing_tags.md)|NOTICE|no|
