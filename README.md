@@ -44,7 +44,7 @@ The goal of this ruleset is to report such errors before they reach `apply`.
 
 ## Rules
 
-No rules are released yet. See [docs/rules/README.md](docs/rules/README.md) for the rules on `main`, with the severity and default state of each.
+No rules are released yet. See [docs/rules/README.md](docs/rules/README.md) for the rules on `main`, with the severity and default state of each. See [docs/configuration.md](docs/configuration.md) for how to configure them.
 
 ## Building the plugin
 
