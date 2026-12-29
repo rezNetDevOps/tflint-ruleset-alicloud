@@ -140,6 +140,19 @@ resource "alicloud_ecs_launch_template" "web" {
 }`,
 			Expected: helper.Issues{},
 		},
+		{
+			Name: "empty variable default",
+			Content: `
+variable "instance_type" {
+  type    = string
+  default = ""
+}
+
+resource "alicloud_instance" "test" {
+  instance_type = var.instance_type
+}`,
+			Expected: helper.Issues{},
+		},
 	}
 
 	rule := NewAlicloudInstanceInvalidInstanceTypeFormatRule()

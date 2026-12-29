@@ -63,7 +63,8 @@ func (r *AlicloudOssBucketInvalidNameRule) Check(runner tflint.Runner) error {
 		}
 
 		err := runner.EvaluateExpr(attribute.Expr, func(name string) error {
-			if ossBucketName.MatchString(name) {
+			// Modules use "" as the default of a variable the caller must set.
+			if name == "" || ossBucketName.MatchString(name) {
 				return nil
 			}
 			return runner.EmitIssue(

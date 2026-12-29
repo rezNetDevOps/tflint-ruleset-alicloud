@@ -36,6 +36,9 @@ needs credentials. This rule reports both without running Terraform.
 The ECS API itself is more lenient, and accepts other cases and, in some
 regions, protocol numbers. The provider does not, so neither does this rule.
 
+An empty string is not reported. Modules often use it as the default of a
+variable that the caller must set, and TFLint checks the module with that default.
+
 ## How To Fix
 
 Use one of the lowercase protocol names:

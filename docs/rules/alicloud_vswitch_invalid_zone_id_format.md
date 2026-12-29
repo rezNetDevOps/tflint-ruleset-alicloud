@@ -42,6 +42,9 @@ block the vswitch uses, including aliased providers. It skips the check when
 that block has no `region` or the value is not known, such as a region set
 only through environment variables.
 
+An empty string is not reported. Modules often use it as the default of a
+variable that the caller must set, and TFLint checks the module with that default.
+
 ## How To Fix
 
 Use a zone in the provider region, or point the vswitch at a provider for the

@@ -170,6 +170,23 @@ resource "alicloud_vswitch" "web" {
 }`,
 			Expected: helper.Issues{},
 		},
+		{
+			Name: "empty variable default",
+			Content: `
+provider "alicloud" {
+  region = "cn-hangzhou"
+}
+
+variable "zone_id" {
+  type    = string
+  default = ""
+}
+
+resource "alicloud_vswitch" "test" {
+  zone_id = var.zone_id
+}`,
+			Expected: helper.Issues{},
+		},
 	}
 
 	rule := NewAlicloudVswitchInvalidZoneIDFormatRule()

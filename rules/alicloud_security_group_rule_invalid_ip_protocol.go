@@ -64,7 +64,8 @@ func (r *AlicloudSecurityGroupRuleInvalidIPProtocolRule) Check(runner tflint.Run
 		}
 
 		err := runner.EvaluateExpr(attribute.Expr, func(protocol string) error {
-			if slices.Contains(securityGroupRuleIPProtocols, protocol) {
+			// Modules use "" as the default of a variable the caller must set.
+			if protocol == "" || slices.Contains(securityGroupRuleIPProtocols, protocol) {
 				return nil
 			}
 			return runner.EmitIssue(
