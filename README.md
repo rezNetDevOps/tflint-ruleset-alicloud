@@ -74,6 +74,12 @@ Run the tests with:
 $ make test
 ```
 
+Run the built plugin with the `tflint` on your `PATH` against the configurations in `integration/`:
+
+```
+$ make e2e
+```
+
 ## Add a new rule
 
 Each rule lives in its own file under `rules/`, with a table-driven test beside it that uses `helper.TestRunner` from [tflint-plugin-sdk](https://github.com/terraform-linters/tflint-plugin-sdk). Rule names follow `alicloud_<resource>_<check>`, where `<resource>` is the resource type without the `alicloud_` prefix, for example `alicloud_instance_invalid_instance_type_format`.

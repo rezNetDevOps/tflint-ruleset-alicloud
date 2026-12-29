@@ -1,0 +1,85 @@
+{
+  "issues": [
+    {
+      "rule": {
+        "name": "alicloud_provider_legacy_source",
+        "severity": "info",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_provider_legacy_source.md"
+      },
+      "message": "\"hashicorp/alicloud\" is not the canonical provider source, use \"aliyun/alicloud\"",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 4,
+          "column": 16
+        },
+        "end": {
+          "line": 4,
+          "column": 36
+        }
+      },
+      "callers": []
+    },
+    {
+      "rule": {
+        "name": "alicloud_instance_previous_generation_type",
+        "severity": "warning",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_instance_previous_generation_type.md"
+      },
+      "message": "\"ecs.sn1ne.large\" is a previous generation instance type, use a current instance family",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 10,
+          "column": 19
+        },
+        "end": {
+          "line": 10,
+          "column": 36
+        }
+      },
+      "callers": []
+    },
+    {
+      "rule": {
+        "name": "alicloud_resource_missing_tags",
+        "severity": "info",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_resource_missing_tags.md"
+      },
+      "message": "alicloud_instance.missing_owner is missing required tags: \"Owner\"",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 21,
+          "column": 10
+        },
+        "end": {
+          "line": 23,
+          "column": 4
+        }
+      },
+      "callers": []
+    },
+    {
+      "rule": {
+        "name": "alicloud_slb_load_balancer_deprecated",
+        "severity": "info",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_slb_load_balancer_deprecated.md"
+      },
+      "message": "\"alicloud_slb_load_balancer\" creates a previous generation Classic Load Balancer, use an Application Load Balancer (ALB) or Network Load Balancer (NLB)",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 26,
+          "column": 1
+        },
+        "end": {
+          "line": 26,
+          "column": 48
+        }
+      },
+      "callers": []
+    }
+  ],
+  "errors": []
+}
