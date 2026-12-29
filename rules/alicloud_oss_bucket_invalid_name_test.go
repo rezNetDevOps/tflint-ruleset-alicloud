@@ -118,6 +118,19 @@ resource "alicloud_oss_bucket" "logs" {
 }`,
 			Expected: helper.Issues{},
 		},
+		{
+			Name: "empty variable default",
+			Content: `
+variable "bucket_name" {
+  type    = string
+  default = ""
+}
+
+resource "alicloud_oss_bucket" "test" {
+  bucket = var.bucket_name
+}`,
+			Expected: helper.Issues{},
+		},
 	}
 
 	rule := NewAlicloudOssBucketInvalidNameRule()

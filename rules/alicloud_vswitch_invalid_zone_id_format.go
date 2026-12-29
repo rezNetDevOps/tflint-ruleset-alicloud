@@ -76,7 +76,8 @@ func (r *AlicloudVswitchInvalidZoneIDFormatRule) Check(runner tflint.Runner) err
 		}
 
 		err := runner.EvaluateExpr(zoneID.Expr, func(zone string) error {
-			if zoneInRegion(zone, region) {
+			// Modules use "" as the default of a variable the caller must set.
+			if zone == "" || zoneInRegion(zone, region) {
 				return nil
 			}
 			return runner.EmitIssue(

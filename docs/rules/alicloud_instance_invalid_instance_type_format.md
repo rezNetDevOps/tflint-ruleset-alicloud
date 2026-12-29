@@ -34,6 +34,9 @@ Every ECS instance type is lowercase and has three parts separated by dots: the
 as `large` or `2xlarge`. This rule checks that shape only. It does not check
 that the type exists or is sold in your zone.
 
+An empty string is not reported. Modules often use it as the default of a
+variable that the caller must set, and TFLint checks the module with that default.
+
 ## How To Fix
 
 Write the instance type as `ecs.<family>.<size>`:

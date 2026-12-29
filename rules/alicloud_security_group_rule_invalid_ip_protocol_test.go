@@ -100,6 +100,21 @@ resource "alicloud_security_group_rule" "ssh" {
 }`,
 			Expected: helper.Issues{},
 		},
+		{
+			Name: "empty variable default",
+			Content: `
+variable "ip_protocol" {
+  type    = string
+  default = ""
+}
+
+resource "alicloud_security_group_rule" "test" {
+  type              = "ingress"
+  security_group_id = "sg-example"
+  ip_protocol = var.ip_protocol
+}`,
+			Expected: helper.Issues{},
+		},
 	}
 
 	rule := NewAlicloudSecurityGroupRuleInvalidIPProtocolRule()

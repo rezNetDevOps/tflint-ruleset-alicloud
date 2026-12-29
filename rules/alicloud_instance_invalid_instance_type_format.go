@@ -63,7 +63,8 @@ func (r *AlicloudInstanceInvalidInstanceTypeFormatRule) Check(runner tflint.Runn
 		}
 
 		err := runner.EvaluateExpr(attribute.Expr, func(instanceType string) error {
-			if instanceTypeFormat.MatchString(instanceType) {
+			// Modules use "" as the default of a variable the caller must set.
+			if instanceType == "" || instanceTypeFormat.MatchString(instanceType) {
 				return nil
 			}
 			return runner.EmitIssue(

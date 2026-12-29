@@ -34,6 +34,9 @@ start and end with a lowercase letter or a digit. This rule checks those rules
 only. It does not check that the name is free, which OSS decides across all
 accounts.
 
+An empty string is not reported. Modules often use it as the default of a
+variable that the caller must set, and TFLint checks the module with that default.
+
 ## How To Fix
 
 Use lowercase letters, digits and hyphens:
