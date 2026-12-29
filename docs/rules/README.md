@@ -22,3 +22,4 @@ These rules enforce best practices.
 |[alicloud_instance_previous_generation_type](alicloud_instance_previous_generation_type.md)|WARNING|no|
 |[alicloud_provider_legacy_source](alicloud_provider_legacy_source.md)|NOTICE|no|
 |[alicloud_resource_missing_tags](alicloud_resource_missing_tags.md)|NOTICE|no|
+|[alicloud_slb_load_balancer_deprecated](alicloud_slb_load_balancer_deprecated.md)|NOTICE|no|

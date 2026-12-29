@@ -12,5 +12,6 @@ var Rules = []tflint.Rule{
 	NewAlicloudRAMPolicyTooLongRule(),
 	NewAlicloudResourceMissingTagsRule(),
 	NewAlicloudSecurityGroupRuleInvalidIPProtocolRule(),
+	NewAlicloudSlbLoadBalancerDeprecatedRule(),
 	NewAlicloudVswitchInvalidZoneIDFormatRule(),
 }
