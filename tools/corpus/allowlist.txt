@@ -4,3 +4,7 @@
 #
 # The path is the file as shown in the report. For a TFLint error, the rule is
 # tflint_error and the path is the directory.
+
+tflint_error alibabacloud-automation/terraform-alicloud-demilitarized-zone-design # indexes a variable whose default is null, which TFLint cannot evaluate
+tflint_error alibabacloud-automation/terraform-alicloud-large-language-model-security-system # puts instance_name, null by default, in a string, which TFLint cannot evaluate
+tflint_error alibabacloud-howto/terraform-templates/terraform-alicloud-db-samples/tsdb # main.tf is not valid HCL
