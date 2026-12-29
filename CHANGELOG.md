@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-29
+
 ### Added
 
 - `alicloud_instance_invalid_instance_type_format` rule
@@ -20,4 +22,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `alicloud_slb_load_balancer_deprecated` rule, disabled by default
 - `alicloud_vswitch_invalid_zone_id_format` rule
 
-[Unreleased]: https://github.com/rezNetDevOps/tflint-ruleset-alicloud/commits/main
+[Unreleased]: https://github.com/rezNetDevOps/tflint-ruleset-alicloud/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/rezNetDevOps/tflint-ruleset-alicloud/releases/tag/v0.1.0

@@ -6,8 +6,6 @@ TFLint ruleset plugin for the Terraform [Alibaba Cloud provider](https://registr
 
 This ruleset focuses on possible errors and best practices for Alibaba Cloud resources. The rules warn about configuration that is valid Terraform but is likely to fail at `terraform apply`, or that follows a practice worth avoiding.
 
-The project is in early development. No release has been published and no rules are available yet.
-
 ## Requirements
 
 - TFLint v0.46+
@@ -15,7 +13,7 @@ The project is in early development. No release has been published and no rules 
 
 ## Installation
 
-Once a release is published, you can install the plugin by adding a config to `.tflint.hcl` and running `tflint --init`:
+You can install the plugin by adding a config to `.tflint.hcl` and running `tflint --init`:
 
 ```hcl
 plugin "alicloud" {
@@ -24,8 +22,6 @@ plugin "alicloud" {
     source  = "github.com/rezNetDevOps/tflint-ruleset-alicloud"
 }
 ```
-
-Until then, build and install the plugin from source as described below.
 
 ## Getting Started
 
@@ -44,7 +40,7 @@ The goal of this ruleset is to report such errors before they reach `apply`.
 
 ## Rules
 
-No rules are released yet. See [docs/rules/README.md](docs/rules/README.md) for the rules on `main`, with the severity and default state of each. See [docs/configuration.md](docs/configuration.md) for how to configure them.
+See [docs/rules/README.md](docs/rules/README.md) for the list of rules, with the severity and default state of each. See [docs/configuration.md](docs/configuration.md) for how to configure them.
 
 ## Building the plugin
 
