@@ -1,7 +1,10 @@
 default: build
 
 test:
-	go test ./...
+	go test $$(go list ./... | grep -v /integration)
+
+e2e:
+	go test -count=1 ./integration
 
 build:
 	go build
@@ -15,4 +18,4 @@ lint:
 	go vet ./...
 	staticcheck ./...
 
-.PHONY: default test build install lint
+.PHONY: default test e2e build install lint

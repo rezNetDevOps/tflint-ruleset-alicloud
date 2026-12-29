@@ -1,0 +1,25 @@
+{
+  "issues": [
+    {
+      "rule": {
+        "name": "alicloud_oss_bucket_invalid_name",
+        "severity": "error",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_oss_bucket_invalid_name.md"
+      },
+      "message": "\"My_Bucket\" is an invalid bucket name, expected 3-63 lowercase letters, digits or hyphens, starting and ending with a letter or digit",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 74,
+          "column": 12
+        },
+        "end": {
+          "line": 74,
+          "column": 23
+        }
+      },
+      "callers": []
+    }
+  ],
+  "errors": []
+}

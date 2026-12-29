@@ -1,0 +1,105 @@
+{
+  "issues": [
+    {
+      "rule": {
+        "name": "alicloud_instance_invalid_instance_type_format",
+        "severity": "error",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_instance_invalid_instance_type_format.md"
+      },
+      "message": "\"ecs.g6\" is an invalid instance type, expected ecs.<family>.<size>",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 6,
+          "column": 19
+        },
+        "end": {
+          "line": 6,
+          "column": 27
+        }
+      },
+      "callers": []
+    },
+    {
+      "rule": {
+        "name": "alicloud_instance_prepaid_missing_period",
+        "severity": "error",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_instance_prepaid_missing_period.md"
+      },
+      "message": "\"period\" is required when instance_charge_type is \"PrePaid\"",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 11,
+          "column": 26
+        },
+        "end": {
+          "line": 11,
+          "column": 35
+        }
+      },
+      "callers": []
+    },
+    {
+      "rule": {
+        "name": "alicloud_oss_bucket_invalid_name",
+        "severity": "error",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_oss_bucket_invalid_name.md"
+      },
+      "message": "\"My_Bucket\" is an invalid bucket name, expected 3-63 lowercase letters, digits or hyphens, starting and ending with a letter or digit",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 15,
+          "column": 12
+        },
+        "end": {
+          "line": 15,
+          "column": 23
+        }
+      },
+      "callers": []
+    },
+    {
+      "rule": {
+        "name": "alicloud_security_group_rule_invalid_ip_protocol",
+        "severity": "error",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_security_group_rule_invalid_ip_protocol.md"
+      },
+      "message": "\"https\" is an invalid IP protocol, expected one of tcp, udp, icmp, icmpv6, gre, all",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 20,
+          "column": 23
+        },
+        "end": {
+          "line": 20,
+          "column": 30
+        }
+      },
+      "callers": []
+    },
+    {
+      "rule": {
+        "name": "alicloud_vswitch_invalid_zone_id_format",
+        "severity": "error",
+        "link": "https://github.com/rezNetDevOps/tflint-ruleset-alicloud/blob/v{{version}}/docs/rules/alicloud_vswitch_invalid_zone_id_format.md"
+      },
+      "message": "\"cn-beijing-h\" is not a zone in provider region \"cn-hangzhou\"",
+      "range": {
+        "filename": "main.tf",
+        "start": {
+          "line": 25,
+          "column": 13
+        },
+        "end": {
+          "line": 25,
+          "column": 27
+        }
+      },
+      "callers": []
+    }
+  ],
+  "errors": []
+}

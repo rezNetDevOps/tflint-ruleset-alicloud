@@ -15,13 +15,14 @@ You need Go (the version in `go.mod`) and
 [TFLint](https://github.com/terraform-linters/tflint).
 
 ```console
-$ make test     # go test ./...
+$ make test     # unit tests
+$ make e2e      # build the plugin and run tflint on integration/
 $ make lint     # gofmt, go vet, staticcheck
 $ make install  # build and copy the plugin to ~/.tflint.d/plugins
 ```
 
-Run `make test` and `make lint` before you open a pull request. CI runs the
-same checks on Linux, macOS and Windows.
+Run `make test`, `make e2e` and `make lint` before you open a pull request. CI
+runs the same checks on Linux, macOS and Windows.
 
 ## Adding a rule
 
