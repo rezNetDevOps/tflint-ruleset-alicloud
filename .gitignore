@@ -1,2 +1,5 @@
 # don't track built binary
 /tflint-ruleset-alicloud
+
+# corpus report
+/tools/corpus/report.json

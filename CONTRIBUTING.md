@@ -17,6 +17,7 @@ You need Go (the version in `go.mod`) and
 ```console
 $ make test     # unit tests
 $ make e2e      # build the plugin and run tflint on integration/
+$ make corpus   # run the plugin over the repositories in tools/corpus (needs jq)
 $ make lint     # gofmt, go vet, staticcheck
 $ make install  # build and copy the plugin to ~/.tflint.d/plugins
 ```

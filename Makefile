@@ -6,6 +6,9 @@ test:
 e2e:
 	go test -count=1 ./integration
 
+corpus:
+	./tools/corpus/run.sh
+
 build:
 	go build
 
@@ -18,4 +21,4 @@ lint:
 	go vet ./...
 	staticcheck ./...
 
-.PHONY: default test e2e build install lint
+.PHONY: default test e2e corpus build install lint

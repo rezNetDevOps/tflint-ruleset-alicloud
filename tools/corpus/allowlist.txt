@@ -1,0 +1,6 @@
+# Known, explained findings, one per line:
+#
+#   <rule> <path> # <reason>
+#
+# The path is the file as shown in the report. For a TFLint error, the rule is
+# tflint_error and the path is the directory.
